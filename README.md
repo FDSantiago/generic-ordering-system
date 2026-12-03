@@ -13,7 +13,7 @@ this is a proposal for our web app, "Generic Ordering System"
 # target audience / users
 our target audience is mainly students and faculty who have limited time before they have to go back to their duties
 
-# the team
-- franz santiago (@FDSantiago)
-- amiel lapuz (@PhantomArcane)
-- harold bermudez (@Haroldberm0105)
+## Team
+- Santiago (@FDSantiago)
+- Lapuz (@PhantomArcane)
+- Bermudez (@Haroldberm0105)
